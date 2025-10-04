@@ -1,0 +1,111 @@
+/* Importing a font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+/* Basic styling for the entire page */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #05c46b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px 0; /* Add padding for long forms */
+}
+
+/* Styling the form container */
+#form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 500px; /* SQUEEZED THE FORM */
+}
+
+/* NEW: Styling for the form header */
+.form-header {
+    text-align: center;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 20px;
+}
+h1 {
+    margin: 0;
+    color: #333;
+}
+#description {
+    margin: 5px 0 0;
+    color: #666;
+    font-size: 0.9em;
+}
+
+
+/* Styling for each group of label/input */
+.form-control {
+    margin-bottom: 20px;
+}
+
+/* Styling for all labels */
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+/* Styling for text inputs, email, number, select, and textarea */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; 
+    font-size: 16px;
+    transition: border-color 0.3s, box-shadow 0.3s; /* Smooth transition for focus */
+}
+
+/* NEW: Suggestion - Add a focus style for better UX */
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="number"]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #05c46b;
+    box-shadow: 0 0 5px rgba(5, 196, 107, 0.5);
+}
+
+
+/* NEW: Suggestion - Better alignment for radio and checkboxes */
+.radio-group label, .checkbox-group label {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    font-weight: 400; /* Make them less bold than main labels */
+}
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+/* Styling the submit button */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #05c46b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #04a25a;
+}
